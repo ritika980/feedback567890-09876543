@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "303cb6db-b80e-416d-a52f-8de8dac7b0ac",
+      "name": "Test User",
+      "email": "test-1779959187460@example.com",
+      "password": "$2b$10$H8NHiOLbjd2oTc9ydl0UuOU16DQODda.UxMvzqJ9UjlaWVSrFq.5m",
+      "createdAt": "2026-05-28T09:06:27.851Z",
+      "updatedAt": "2026-05-28T09:06:27.852Z"
+    }
+  ],
+  "feedbacks": [
+    {
+      "id": "55c1f9cd-cfe7-42bc-a062-06a8470ff5b9",
+      "title": "First feedback",
+      "message": "It works",
+      "category": "Suggestion",
+      "rating": 5,
+      "createdBy": "303cb6db-b80e-416d-a52f-8de8dac7b0ac",
+      "createdAt": "2026-05-28T09:06:28.121Z",
+      "updatedAt": "2026-05-28T09:06:28.121Z"
+    }
+  ]
+}
